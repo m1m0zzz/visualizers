@@ -58,7 +58,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "@next/bundle-analyzer": "15.5.29",
+    "@next/bundle-analyzer": "16.5.1",
     "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
     "@types/audioworklet": "0.0.103",
